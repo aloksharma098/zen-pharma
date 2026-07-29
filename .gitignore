@@ -1,0 +1,20 @@
+# Environment files
+.env 
+
+# Logs
+*.log 
+
+Node modules
+node_modules/ 
+
+
+# VS Code settings
+.vscode/
+
+# Terraform files
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+
+# Mac files
+.DS_Store
